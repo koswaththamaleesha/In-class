@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Welcome</title>
+</head>
+<body>
+    <h1 id="greeting">Loading...</h1>
+    <a href="/">Go Back</a>
+
+    <script>
+        // 1. Get the URL parameters (e.g., ?name=Alice)
+        const urlParams = new URLSearchParams(window.location.search);
+        const userName = urlParams.get('name');
+
+        // 2. Display the name in the H1 tag
+        if (userName) {
+            document.getElementById('greeting').innerText = `Hello, ${userName}!`;
+        } else {
+            document.getElementById('greeting').innerText = "Hello, Stranger!";
+        }
+    </script>
+</body>
+</html>
